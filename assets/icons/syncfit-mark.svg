@@ -1,0 +1,16 @@
+<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="SYNCfit mark">
+  <defs>
+    <clipPath id="tTop"><circle cx="50" cy="32" r="12"/></clipPath>
+    <clipPath id="tBot"><circle cx="50" cy="68" r="12"/></clipPath>
+    <mask id="tCutBlue" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
+      <rect width="100" height="100" fill="white"/>
+      <circle cx="39" cy="50" r="21" fill="none" stroke="black" stroke-width="14" clip-path="url(#tTop)"/>
+    </mask>
+    <mask id="tCutOrange" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
+      <rect width="100" height="100" fill="white"/>
+      <circle cx="61" cy="50" r="21" fill="none" stroke="black" stroke-width="14" clip-path="url(#tBot)"/>
+    </mask>
+  </defs>
+  <circle cx="39" cy="50" r="21" stroke="#F97316" stroke-width="9" mask="url(#tCutOrange)"/>
+  <circle cx="61" cy="50" r="21" stroke="#6366F1" stroke-width="9" mask="url(#tCutBlue)"/>
+</svg>
